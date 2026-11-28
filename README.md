@@ -1,36 +1,84 @@
-# 谷歌天气小青蛙 Froggy 图库
+<div align="center">
 
-谷歌天气卡片里那只小青蛙的图片合集，自己备份、自己的小组件脚本直接从这里取图。
+# 🐸 小青蛙天气图库
 
-## 里面有什么
+**谷歌天气里那只小青蛙 Froggy 的全套插画，一张不落地收在这里。**
+
+晴天去湖边野餐，下雨撑一把彩虹伞，暴风雪就躲回蘑菇屋里烤火。<br>
+天气怎么变，它都有自己的过法。
+
+<img src="standard/sunny_day_default_1.png" width="100%" alt="晴天的小青蛙">
+
+</div>
+
+## 这里有什么
 
 | 文件夹 | 内容 | 数量 |
 |---|---|---|
-| `standard/` | 2026 新版（厚涂、带纵深的那套），谷歌线上现行版，1944×320 横幅 | 219 张 |
-| `v2/` | 新版的早期编号版里，和上面不重复的图（多为没画雨雪线的干净版） | 95 张 |
-| `game/` | 小游戏 Froggy's World 的公开素材 | 164 个 |
-| `old/` | 旧版扁平画风两套 | 105 个文件 |
+| [`standard/`](standard) | **2026 新版**：厚涂质感、带纵深的那一套，谷歌线上正在用的版本，1944×320 横幅 | **219 张** |
+| [`v2/`](v2) | 新版的早期编号版里独有的图，多是没画雨雪线的“干净版”，也有几个别处没有的场景 | 95 张 |
+| [`game/`](game) | 小游戏 Froggy's World 的公开素材：角色、道具、贴图 | 164 个 |
+| [`old/`](old) | 旧版扁平画风的两套，留作纪念 | 两套 |
 
-各天气有几张见 [清单.txt](清单.txt)，完整文件名见 [standard_list.txt](standard_list.txt) 和 [v2_list.txt](v2_list.txt)。
+## 先看几张
 
-## 新版文件名怎么读
+| | |
+|---|---|
+| <img src="standard/light_rain_day_default_1.png" alt="小雨"><br>小雨 · 白天 | <img src="standard/clear_night_default_1.png" alt="夜晴"><br>晴夜 |
+| <img src="standard/snow_and_wind_day_default_1.png" alt="风雪"><br>风雪 · 白天 | <img src="standard/thunderstorms_night_extreme_1.png" alt="雷雨"><br>雷雨夜 · 躲在屋里 |
+| <img src="standard/medium_heavy_snow_day_default_1.png" alt="大雪"><br>中到大雪 · 白天 | <img src="standard/haze_fog_dust_smoke_day_default_1.png" alt="雾霾"><br>雾 / 霾 / 沙尘 |
 
-`天气_时段_温度_序号.png`，例如 `light_rain_day_cold_1.png` 是“小雨、白天、冷、第 1 张”。
+## 文件名怎么读
 
-- **时段**：day 白天，night 夜晚
-- **温度**：default 常温，cold 冷，freezing 冰冻，extreme 极端天气（青蛙躲在蘑菇屋里）
-- **天气（17 种）**：
-  sunny 晴、mostly_sunny 大部晴、partly_cloudy 局部多云、mostly_cloudy 大部多云、cloudy 阴、clear 夜晴、mostly_clear 夜间大部晴、light_rain 小雨、medium_heavy_rain 中到大雨、thunderstorms 雷雨、light_snow 小雪、medium_heavy_snow 中到大雪、snow_and_wind 风雪、rain_and_snow_mix 雨夹雪、hail_rain_sleet 冰雹冻雨、haze_fog_dust_smoke 雾霾沙尘、windy_breezy 大风
+新版图的名字是四段拼起来的：
+
+```
+天气 _ 时段 _ 温度 _ 序号 .png
+light_rain_day_cold_1.png   →   小雨 · 白天 · 冷 · 第 1 张
+```
+
+**时段**　`day` 白天　`night` 夜晚
+
+**温度**　`default` 常温　`cold` 冷　`freezing` 冰冻　`extreme` 极端天气（青蛙躲在蘑菇屋里）
+
+**天气**　共 17 种：
+
+| 名字 | 天气 | 张数 | 名字 | 天气 | 张数 |
+|---|---|---|---|---|---|
+| `sunny` | 晴 | 16 | `light_rain` | 小雨 | 16 |
+| `mostly_sunny` | 大部晴 | 10 | `medium_heavy_rain` | 中到大雨 | 16 |
+| `partly_cloudy` | 局部多云 | 24 | `thunderstorms` | 雷雨 | 16 |
+| `mostly_cloudy` | 大部多云 | 21 | `hail_rain_sleet` | 冰雹 / 冻雨 | 7 |
+| `cloudy` | 阴 | 16 | `rain_and_snow_mix` | 雨夹雪 | 8 |
+| `clear` | 晴夜 | 10 | `light_snow` | 小雪 | 9 |
+| `mostly_clear` | 夜间大部晴 | 8 | `medium_heavy_snow` | 中到大雪 | 9 |
+| `windy_breezy` | 大风 | 8 | `snow_and_wind` | 风雪 | 9 |
+| `haze_fog_dust_smoke` | 雾 / 霾 / 沙尘 | 16 | | | |
+
+每个组合各有几张，见 [清单.txt](清单.txt)；全部文件名见 [standard_list.txt](standard_list.txt) 和 [v2_list.txt](v2_list.txt)。
 
 ## 怎么取图
+
+把文件名接在这个地址后面就行：
 
 ```
 https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/standard/文件名
 ```
 
-例如：
+比如晴天第 1 张：
+
+```
 https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/standard/sunny_day_default_1.png
+```
+
+小组件、脚本、壁纸，都可以直接这样用。
+
+## 这套图是怎么来的
+
+谷歌在 2026 年请 Oddfellows 工作室把 Froggy 整个重画了一遍，官方说法是近 300 张插画。这些图只出现在手机的谷歌天气卡片里，没有公开的合集。
+
+`standard/` 里的 219 张是把 17 种天气、白天黑夜、4 个温度档的每个序号逐个核对过的，谷歌线上现行的版本都在这里。早期编号版还有一部分编号没找到，找到了会继续补进来。
 
 ## 说明
 
-图片版权归 Google 所有，这里只做个人自用备份，不作商用。
+图片版权归 Google 所有。这里只是个人自用的备份，不作任何商业用途。
