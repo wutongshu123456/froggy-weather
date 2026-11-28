@@ -7,7 +7,7 @@
 // 钥匙不写在这个文件里：第一次在 Scriptable 里点运行时会弹框让你粘贴，
 // 之后存在手机的钥匙串里，别人拿到这个文件也看不到。
 // 青蛙图：2026 新版小青蛙（厚涂那套，图是谷歌的），从你自己的 GitHub 仓库
-//   wutongshu123456/froggy-weather 的 widget 文件夹取（219 张，已按青蛙位置裁好，共约 8M）。
+//   wutongshu123456/froggy-weather 的 w2 文件夹取（219 张，上面是天、下面是整幅场景，青蛙小小的站在下面）。
 // 第一次在 Scriptable 里运行时一次全下到手机里；之后小组件只用手机里的图，不再连 GitHub。
 // 按 天气 + 白天黑夜 + 冷不冷 挑图：10 度以下换“冷”的那组，0 度以下换“冰冻”的那组，暴雨暴雪用躲进蘑菇屋的那组。
 // 在 Scriptable 里运行会出菜单：预览 / 重新下载青蛙图 / 换彩云钥匙。
@@ -22,14 +22,110 @@ const LON = 120.16;         // 经度
 const KEY_NAME = "froggy_caiyun_token";
 
 const IMG_BASES = [
-  "https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/widget/",
-  "https://cdn.jsdelivr.net/gh/wutongshu123456/froggy-weather@main/widget/",
+  "https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/w2/",
+  "https://cdn.jsdelivr.net/gh/wutongshu123456/froggy-weather@main/w2/",
 ];
 
-// 每一组（天气_时段_温度档）有几张图
-const COUNTS = {
-  "clear_night_cold": 2, "clear_night_default": 5, "clear_night_extreme": 1, "clear_night_freezing": 2, "cloudy_day_cold": 3, "cloudy_day_default": 3, "cloudy_day_extreme": 1, "cloudy_day_freezing": 1, "cloudy_night_cold": 2, "cloudy_night_default": 3, "cloudy_night_extreme": 1, "cloudy_night_freezing": 2, "hail_rain_sleet_day_default": 1, "hail_rain_sleet_day_extreme": 1, "hail_rain_sleet_day_freezing": 2, "hail_rain_sleet_night_default": 1, "hail_rain_sleet_night_extreme": 1, "hail_rain_sleet_night_freezing": 1, "haze_fog_dust_smoke_day_cold": 1, "haze_fog_dust_smoke_day_default": 5, "haze_fog_dust_smoke_day_extreme": 1, "haze_fog_dust_smoke_day_freezing": 1, "haze_fog_dust_smoke_night_cold": 1, "haze_fog_dust_smoke_night_default": 5, "haze_fog_dust_smoke_night_extreme": 1, "haze_fog_dust_smoke_night_freezing": 1, "light_rain_day_cold": 3, "light_rain_day_default": 4, "light_rain_day_extreme": 1, "light_rain_night_cold": 3, "light_rain_night_default": 4, "light_rain_night_extreme": 1, "light_snow_day_default": 4, "light_snow_day_extreme": 1, "light_snow_night_default": 3, "light_snow_night_extreme": 1, "medium_heavy_rain_day_cold": 3, "medium_heavy_rain_day_default": 4, "medium_heavy_rain_day_extreme": 1, "medium_heavy_rain_night_cold": 3, "medium_heavy_rain_night_default": 4, "medium_heavy_rain_night_extreme": 1, "medium_heavy_snow_day_default": 4, "medium_heavy_snow_day_extreme": 1, "medium_heavy_snow_night_default": 3, "medium_heavy_snow_night_extreme": 1, "mostly_clear_night_cold": 2, "mostly_clear_night_default": 3, "mostly_clear_night_extreme": 1, "mostly_clear_night_freezing": 2, "mostly_cloudy_day_cold": 2, "mostly_cloudy_day_default": 7, "mostly_cloudy_day_extreme": 1, "mostly_cloudy_day_freezing": 2, "mostly_cloudy_night_cold": 2, "mostly_cloudy_night_default": 4, "mostly_cloudy_night_extreme": 1, "mostly_cloudy_night_freezing": 2, "mostly_sunny_day_cold": 2, "mostly_sunny_day_default": 5, "mostly_sunny_day_extreme": 1, "mostly_sunny_day_freezing": 2, "partly_cloudy_day_cold": 4, "partly_cloudy_day_default": 8, "partly_cloudy_day_extreme": 1, "partly_cloudy_day_freezing": 3, "partly_cloudy_night_cold": 1, "partly_cloudy_night_default": 5, "partly_cloudy_night_extreme": 1, "partly_cloudy_night_freezing": 1, "rain_and_snow_mix_day_cold": 1, "rain_and_snow_mix_day_default": 1, "rain_and_snow_mix_day_extreme": 1, "rain_and_snow_mix_day_freezing": 1, "rain_and_snow_mix_night_default": 1, "rain_and_snow_mix_night_extreme": 1, "rain_and_snow_mix_night_freezing": 2, "snow_and_wind_day_default": 4, "snow_and_wind_day_extreme": 1, "snow_and_wind_night_default": 3, "snow_and_wind_night_extreme": 1, "sunny_day_cold": 4, "sunny_day_default": 8, "sunny_day_extreme": 1, "sunny_day_freezing": 3, "thunderstorms_day_cold": 3, "thunderstorms_day_default": 4, "thunderstorms_day_extreme": 1, "thunderstorms_night_cold": 3, "thunderstorms_night_default": 4, "thunderstorms_night_extreme": 1, "windy_breezy_day_cold": 3, "windy_breezy_day_default": 3, "windy_breezy_day_extreme": 1, "windy_breezy_day_freezing": 1
+// 每一组（天气_时段_温度档）里每张图的青蛙在左起第几格（图宽 1020）；有几个数就是有几张图
+const FROGX = {
+  "clear_night_cold": [338, 510],
+  "clear_night_default": [468, 310, 338, 510, 510],
+  "clear_night_extreme": [510],
+  "clear_night_freezing": [510, 510],
+  "cloudy_day_cold": [392, 408, 510],
+  "cloudy_day_default": [394, 510, 340],
+  "cloudy_day_extreme": [510],
+  "cloudy_day_freezing": [357],
+  "cloudy_night_cold": [510, 395],
+  "cloudy_night_default": [468, 510, 300],
+  "cloudy_night_extreme": [510],
+  "cloudy_night_freezing": [510, 510],
+  "hail_rain_sleet_day_default": [510],
+  "hail_rain_sleet_day_extreme": [510],
+  "hail_rain_sleet_day_freezing": [510, 510],
+  "hail_rain_sleet_night_default": [510],
+  "hail_rain_sleet_night_extreme": [510],
+  "hail_rain_sleet_night_freezing": [510],
+  "haze_fog_dust_smoke_day_cold": [510],
+  "haze_fog_dust_smoke_day_default": [510, 510, 510, 408, 510],
+  "haze_fog_dust_smoke_day_extreme": [510],
+  "haze_fog_dust_smoke_day_freezing": [510],
+  "haze_fog_dust_smoke_night_cold": [300],
+  "haze_fog_dust_smoke_night_default": [510, 510, 395, 310, 510],
+  "haze_fog_dust_smoke_night_extreme": [510],
+  "haze_fog_dust_smoke_night_freezing": [510],
+  "light_rain_day_cold": [410, 510, 401],
+  "light_rain_day_default": [510, 494, 510, 426],
+  "light_rain_day_extreme": [510],
+  "light_rain_night_cold": [510, 510, 510],
+  "light_rain_night_default": [510, 510, 510, 395],
+  "light_rain_night_extreme": [510],
+  "light_snow_day_default": [510, 510, 510, 363],
+  "light_snow_day_extreme": [510],
+  "light_snow_night_default": [510, 434, 510],
+  "light_snow_night_extreme": [510],
+  "medium_heavy_rain_day_cold": [510, 510, 510],
+  "medium_heavy_rain_day_default": [510, 436, 397, 510],
+  "medium_heavy_rain_day_extreme": [510],
+  "medium_heavy_rain_night_cold": [510, 510, 510],
+  "medium_heavy_rain_night_default": [510, 510, 510, 433],
+  "medium_heavy_rain_night_extreme": [510],
+  "medium_heavy_snow_day_default": [510, 510, 510, 510],
+  "medium_heavy_snow_day_extreme": [510],
+  "medium_heavy_snow_night_default": [510, 510, 510],
+  "medium_heavy_snow_night_extreme": [510],
+  "mostly_clear_night_cold": [510, 310],
+  "mostly_clear_night_default": [334, 510, 397],
+  "mostly_clear_night_extreme": [510],
+  "mostly_clear_night_freezing": [344, 510],
+  "mostly_cloudy_day_cold": [510, 360],
+  "mostly_cloudy_day_default": [398, 510, 518, 510, 510, 510, 510],
+  "mostly_cloudy_day_extreme": [510],
+  "mostly_cloudy_day_freezing": [510, 510],
+  "mostly_cloudy_night_cold": [510, 395],
+  "mostly_cloudy_night_default": [466, 510, 299, 510],
+  "mostly_cloudy_night_extreme": [510],
+  "mostly_cloudy_night_freezing": [510, 510],
+  "mostly_sunny_day_cold": [510, 426],
+  "mostly_sunny_day_default": [341, 404, 472, 510, 439],
+  "mostly_sunny_day_extreme": [510],
+  "mostly_sunny_day_freezing": [439, 270],
+  "partly_cloudy_day_cold": [510, 374, 510, 403],
+  "partly_cloudy_day_default": [510, 440, 520, 344, 510, 443, 510, 510],
+  "partly_cloudy_day_extreme": [510],
+  "partly_cloudy_day_freezing": [510, 510, 510],
+  "partly_cloudy_night_cold": [310],
+  "partly_cloudy_night_default": [300, 510, 510, 510, 510],
+  "partly_cloudy_night_extreme": [510],
+  "partly_cloudy_night_freezing": [510],
+  "rain_and_snow_mix_day_cold": [510],
+  "rain_and_snow_mix_day_default": [510],
+  "rain_and_snow_mix_day_extreme": [510],
+  "rain_and_snow_mix_day_freezing": [510],
+  "rain_and_snow_mix_night_default": [510],
+  "rain_and_snow_mix_night_extreme": [510],
+  "rain_and_snow_mix_night_freezing": [510, 510],
+  "snow_and_wind_day_default": [510, 510, 429, 500],
+  "snow_and_wind_day_extreme": [510],
+  "snow_and_wind_night_default": [510, 510, 499],
+  "snow_and_wind_night_extreme": [510],
+  "sunny_day_cold": [403, 408, 510, 403],
+  "sunny_day_default": [416, 510, 298, 332, 470, 510, 510, 510],
+  "sunny_day_extreme": [510],
+  "sunny_day_freezing": [510, 510, 510],
+  "thunderstorms_day_cold": [510, 510, 510],
+  "thunderstorms_day_default": [510, 510, 510, 510],
+  "thunderstorms_day_extreme": [510],
+  "thunderstorms_night_cold": [510, 510, 510],
+  "thunderstorms_night_default": [510, 510, 510, 510],
+  "thunderstorms_night_extreme": [510],
+  "windy_breezy_day_cold": [510, 510, 499],
+  "windy_breezy_day_default": [460, 510, 510],
+  "windy_breezy_day_extreme": [510],
+  "windy_breezy_day_freezing": [510],
 };
+const COUNTS = {};
+for (const g0 in FROGX) COUNTS[g0] = FROGX[g0].length;
 
 // 彩云的天气代号 → [青蛙图的天气名, 中文说法, 是不是极端天气]
 function describe(sky, isDay, cloud) {
@@ -106,7 +202,8 @@ function isNum(x) { return typeof x === "number" && isFinite(x); }
 function pad2(n) { return (n < 10 ? "0" : "") + n; }
 
 const fm = FileManager.local();
-const dir = fm.joinPath(fm.documentsDirectory(), "froggy2026");
+const dir = fm.joinPath(fm.documentsDirectory(), "froggy2026b");
+try { const old = fm.joinPath(fm.documentsDirectory(), "froggy2026"); if (fm.fileExists(old)) fm.remove(old); } catch (e) {}   // 上一版裁得太近的图，删掉省地方
 if (!fm.fileExists(dir)) fm.createDirectory(dir, true);
 
 // 取钥匙：钥匙串里有就用；没有且是在 App 里运行，就弹框让你粘贴
@@ -229,6 +326,7 @@ async function downloadList(list) {
 }
 
 // 挑图：只从手机里已有的挑，随机换。这一类一张都没有时才去下一张。
+let LAST = "";   // 这次挑中的是哪张
 async function getImage(kind) {
   const n = COUNTS[kind] || 1;
   const have = [];
@@ -240,26 +338,30 @@ async function getImage(kind) {
     const i = Math.floor(Math.random() * have.length);
     try {
       const img = fm.readImage(fm.joinPath(dir, have[i]));
-      if (img) return img;
+      if (img) { LAST = have[i]; return img; }
     } catch (e) {}
     have.splice(i, 1);   // 这张读不出来，换一张
   }
   const name = kind + "_" + (Math.floor(Math.random() * n) + 1) + ".jpg";
   if (await fetchOne(name)) {
-    try { return fm.readImage(fm.joinPath(dir, name)); } catch (e) {}
+    try { LAST = name; return fm.readImage(fm.joinPath(dir, name)); } catch (e) {}
   }
   return null;
 }
 
-// 图是 682×320 的横图，青蛙固定在左起 218 的位置。
-// 中号、超大号：整张用（青蛙在左，字在右）。小号、大号：裁一块方的，青蛙落在右边六成的位置，字在左上。
-const FROG_X = 218;
-function cropFor(img, family) {
+// 图是 1020×480：上半截是天，下半截是整幅场景，青蛙小小的站在下面，字放在左上的天上。
+// 中号、超大号：整张用。小号、大号：裁一块方的，尽量让青蛙落在右边六成的位置。
+function frogX(name) {
+  const m = /^(.*)_(\d+)\.jpg$/.exec(name || "");
+  const arr = m ? FROGX[m[1]] : null;
+  return (arr && arr[m[2] - 1]) || 510;
+}
+function cropFor(img, family, name) {
   const w = img.size.width, h = img.size.height;
   if (family === "medium" || family === "extraLarge") return img;
-  let cw = Math.round(h * (family === "large" ? 0.95 : 1));
+  let cw = h;
   if (cw > w) cw = w;
-  let x = Math.round(FROG_X * w / 682 - cw * 0.62);
+  let x = Math.round(frogX(name) * w / 1020 - cw * 0.6);
   if (x < 0) x = 0;
   if (x + cw > w) x = w - cw;
   const ctx = new DrawContext();
@@ -286,7 +388,7 @@ function addText(stack, s, size, bold, opacity) {
 
 async function build() {
   const family = config.widgetFamily || "small";
-  RIGHT = (family === "medium" || family === "extraLarge");
+  RIGHT = false;
   const w = new ListWidget();
   w.setPadding(12, 14, 12, 14);
   w.refreshAfterDate = new Date(Date.now() + 30 * 60 * 1000);
@@ -302,7 +404,7 @@ async function build() {
     temp = rnd(c.temp) + "°";
     extra = "体感 " + rnd(c.feel) + "°";
     // 今天的完整高低温有就显示；没有（比如晚上才第一次运行）就显示明天的
-    if (c.day === ymd(new Date()) && family !== "small") {   // 小号地方小，只留体感，不挡青蛙
+    if (c.day === ymd(new Date())) {
       if (c.full && isNum(c.max) && isNum(c.min)) {
         extra += "  " + rnd(c.max) + "°/" + rnd(c.min) + "°";
       } else if (isNum(c.tmax) && isNum(c.tmin)) {
@@ -315,7 +417,7 @@ async function build() {
 
   const img = await getImage(kind);
   if (img) {
-    w.backgroundImage = cropFor(img, family);
+    w.backgroundImage = cropFor(img, family, LAST);
   } else {
     const g = new LinearGradient();
     g.colors = [new Color("#3b6fd4"), new Color("#1b2a55")];
@@ -323,7 +425,7 @@ async function build() {
     w.backgroundGradient = g;
   }
 
-  const big = family === "small" ? 30 : 42;
+  const big = family === "small" ? 34 : 42;
   addText(w, line1, 13, true, 0.95);
   addText(w, temp, big, true);
   addText(w, cond, 14, true);
