@@ -59,5 +59,342 @@ snow_and_wind（风雪） | night | 3 | 0 | 0 | 1 | 4
 
 总计 219 张
 
-附：新版_早期编号版独有/ 95 张 —— 谷歌另一套地址（weather/froggie/v2/mobile/sm_l/编号_天气_时段_温度_地点.png）里与上面不重复的图：多为同场景但没画雨雪线的干净版，另有几张现行目录没有的场景。
+==========
+早期编号版（谷歌改版初期用的一套，带编号和地点名）
+地址规律：https://www.gstatic.com/weather/froggie/v2/mobile/sm_l/<编号>_<天气>_<时段>_<温度>_<地点>.png（1944×320）
+同一套还有窄一点的版本：把 sm_l 换成 l（1312×320，画面左右裁短，更适合手机小组件）
+编号 1–293，共查到 258 张：其中 129 张与现行版逐像素相同（已逐张比对，不重复存），独有 129 张存在「新版_早期编号版独有」。
+独有里有 31 张是“东京街边咖啡馆”版（背景有晴空塔、东京塔、富士山），现行版里没有。
+窄版（l 目录）258 张全套存在「新版_其它尺寸/l」。
+合计不重复的新版大图：现行版 219 + 编号版独有 129 = 348 张。
+
+—— 编号版独有 129 张 ——
+07_Sunny_Day_Default_WalkableUrbanStreet
+14_Sunny_Day_Cold_StreetSideCafe-Tokyo
+39_Mostly-Sunny_Day_Cold_StreetSideCafe-Tokyo
+61_Partly-Cloudy_Day_Default_WalkableUrbanStreet
+68_Partly-Cloudy_Day_Cold_StreetSideCafe-Tokyo
+72_Partly-Cloudy_Day_Freezing_StreetSideCafe-Tokyo
+78_Partly-Cloudy_Night_Default_StreetsideCafe-Tokyo
+87_Mostly-Cloudy_Day_Default_StreetSideCafe-Tokyo
+94_Mostly-Cloudy_Day_Cold_StreetSideCafe-Tokyo
+97_Mostly-Cloudy_Day_Freezing_StreetSideCafe-Tokyo
+104_Mostly-Cloudy_Night_Default_StreetsideCafe-Tokyo
+119_Cloudy_Day_Cold_StreetSideCafe-Tokyo
+127_Windy-Breezy_Day_Cold_WalkableUrbanStreet
+134_Light-Rain_Day_Default_UrbanCityPark
+135_Light-Rain_Day_Default_TrainStation
+136_Light-Rain_Day_Default_StreetSideCafe-Generic
+137_Light-Rain_Day_Default_StreetSideCafe-Tokyo
+138_Light-Rain_Day_Default_SculptureGarden
+139_Light-Rain_Day_Cold_SculptureGarden
+140_Light-Rain_Day_Cold_MushroomHouse
+141_Light-Rain_Day_Cold_UrbanCityPark
+142_Light-Rain_Day_Extreme_InsideFroggysHome
+144_Light-Rain_Night_Default_TrainStation
+145_Light-Rain_Night_Default_WalkableUrbanStreet
+146_Light-Rain_Night_Default_WalkableUrbanStreet
+147_Light-Rain_Night_Default_Hillside
+148_Light-Rain_Night_Cold_MushroomHouse
+149_Light-Rain_Night_Cold_StreetsideCafe-Generic
+150_Light-Rain_Night_Cold_StreetsideCafe-Tokyo
+151_Light-Rain_Night_Cold_MushroomHouse
+152_Light-Rain_Night_Extreme_InsideFroggysHome
+153_Med-Heavy-Rain_Day_Default_TrainStation
+154_Med-Heavy-Rain_Day_Default_TrainStation
+155_Med-Heavy-Rain_Day_Default_Hillside
+156_Med_Heavy_Rain_Day_Default_MushroomHouse
+157_Med-Heavy-Rain_Day_Cold_Creek
+158_Med-Heavy-Rain_Day_Cold_UrbanCityPark
+159_Med-Heavy-Rain_Day_Cold_WalkableUrbanStreet
+160_Med-Heavy-Rain_Day_Cold_WalkableUrbanStreet
+161_Med-Heavy-Rain_Day_Extreme_InsideFroggysHome
+162_Med-Heavy-Rain_Night_Default_MushroomHouse
+163_Med-Heavy-Rain_Night_Default_TrainStation
+164_Med-Heavy-Rain_Night_Default_StreetsideCafe-Generic
+165_Medium-Heavy-Rain_Night_Default_StreetsideCafe-Tokyo
+166_Med-Heavy-Rain_Night_Default_StreetsideCafe-Generic
+167_Medium-Heavy-Rain_Night_Default_StreetsideCafe-Tokyo
+168_Med-Heavy-Rain_Night_Cold_MushroomHouse
+169_Med-Heavy-Rain_Night_Cold_MushroomHouse
+170_Med-Heavy-Rain_Night_Cold_StreetsideCafe-Generic
+171_Medium-Heavy-Rain_Night_Cold_StreetsideCafe-Tokyo
+172_Med-Heavy-Rain_Night_Extreme_InsideFroggysHome
+173_Thunderstorms_Day_Default_MushroomHouse
+174_Thunderstorms_Day_Default_StreetSideCafe-Generic
+175_Thunderstorms_Day_Default_StreetSideCafe-Tokyo
+176_Thunderstorms_Day_Default_WalkableUrbanStreet
+177_Thunderstorms_Day_Default_WalkableUrbanStreet
+178_Thunderstorms_Day_Default_MushroomHouse
+179_Thunderstorms_Day_Cold_MushroomHouse
+180_Thunderstorms_Day_Cold_WalkableUrbanStreet
+181_Thunderstorms_Day_Cold_WalkableUrbanStreet
+183_Thunderstorms_Day_Cold_StreetSideCafe-Tokyo
+184_Thunderstorms_Day_Extreme_InsideFroggysHome
+185_Thunderstorms_Night_Default_MushroomHouse
+186_Thunderstorms_Night_Default_MushroomHouse
+187_Thunderstorms_Night_Default_StreetsideCafe-Generic
+188_Thunderstorms_Night_Default_StreetsideCafe-Tokyo
+189_Thunderstorms_Night_Default_WalkableUrbanStreet
+190_Thunderstorms_Night_Default_WalkableUrbanStreet
+191_Thunderstorm_Night_Cold_WalkableUrbanStreet
+192_Thunderstorms_Night_Cold_WalkableUrbanStreet
+193_Thunderstorms_Night_Cold_StreetsideCafe-Generic
+194_Thunderstorms_Night_Cold_StreetsideCafe-Tokyo
+195_Thunderstorms_Night_Cold_MushroomHouse
+196_Thunderstorms_Night_Extreme_InsideFroggysHome
+197_Hail-Rain-Sleet_Day_Cold_TrainStation
+198_Hail-Rain-Sleet_Day_Freezing_StreetSideCafe-Generic
+199_Hail-Rain-Sleet_Day_Freezing_StreetSideCafe-Tokyo
+200_Rain-Hail-Sleet_Day_Freezing_WalkableUrbanStreet
+201_Hail-Rain-Sleet_Day_Freezing_WalkableUrbanStreet
+202_Hail-Rain-Sleet_Day_Extreme_InsideFroggysHome
+203_Hail-Rain-Sleet_Night_Cold_MushroomHouse
+204_Hail-Rain-Sleet_Night_Freezing_MushroomHouse
+205_Hail-Rain-Sleet_Night_Extreme_InsideFroggysHome
+221_Light-Snow_Day_Default_StreetSideCafe-Generic
+222_Light-Snow_Day_Default_StreetSideCafe-Tokyo
+223_Light-Snow_Day_Default_MushroomHouse
+224_Light-Snow_Day_Default_MushroomHouse
+225_Light-Snow_Day_Default_Hillside
+226_Light-Snow_Day_Extreme_InsideFroggysHome
+227_Light-Snow_Night_Default_MushroomHouse
+228_Light-Snow_Night_Default_Hillside
+229_Light-Snow_Night_Default_StreetsideCafe-Generic
+230_Light-Snow_Night_Default_StreetsideCafe-Tokyo
+231_Light-Snow_Night_Extreme_InsideFroggysHome
+232_Med-Heavy-Snow_Day_Default_StreetSideCafe-Generic
+233_Med-Heavy-Snow_Day_Default_StreetSideCafe-Tokyo
+234_Med-Heavy-Snow_Day_Default_Creek
+235_Med-Heavy-Snow_Day_Default_MushroomHouse
+236_Med-Heavy-Snow_Day_Default_UrbanCityPark
+237_Med-Heavy-Snow_Day_Extreme_InsideFroggysHome
+238_Med-Heavy-Snow_Night_Default_MushroomHouse
+239_Med-Heavy-Snow_Night_Default_StreetsideCafe-Generic
+240_Medium-Heavy-Snow_Night_Default_StreetsideCafe-Tokyo
+241_Med-Heavy-Snow_Night_Default_TrainStation
+242_Med-Heavy-Snow_Night_Extreme_InsideFroggysHome
+243_Snow_And_Wind_Day_Default_StreetSideCafe-Generic
+244_Snow_And_Wind_Day_Default_StreetSideCafe-Tokyo
+245_Snow-And-Wind_Day_Default_UrbanCityPark
+246_Snow-And-Wind_Day_Default_Hillside
+247_Snow-And-Wind_Day_Default_TrainStation
+248_Snow-And-Wind_Day_Extreme_InsideFroggysHome
+249_Snow_And_Wind_Night_Default_MushroomHouse
+250_Snow_And_Wind_Night_Default_StreetsideCafe-Generic
+251_Snow_And_Wind_Night_Default_StreetsideCafe-Tokyo
+252_Snow_And_Wind_Night_Default_TrainStation
+253_Snow-And-Wind_Night_Extreme_InsideFroggysHome
+254_Rain-And-Snow-Mix_Day_Cold_UrbanCityPark
+255_Rain_And_Snow-Mix_Day_Freezing_MushroomHouse
+256_Rain_And_Snow-Mix_Day_Freezing_MushroomHouse
+257_Rain-And-Snow-Mix_Day_Extreme_InsideFroggysHome
+258_Rain_And_Snow-Mix_Night_Night_Cold_StreetsideCafe-Generic
+259_Rain_And_Snow-Mix_Night_Cold_StreetsideCafe-Tokyo
+260_Rain_And_Snow-Mix_Night_Freezing_MushroomHouse
+261_Rain_And_Snow_Night_Freezing_MushroomHouse
+262_Rain-And-Snow_Night_Extreme_InsideFroggysHome
+265_Haze-Fog-Dust-Smoke_Day_Default_StreetSideCafe-Tokyo
+271_Haze-Fog-Dust-Smoke_Day_Freezing_StreetSideCafe-Tokyo
+276_Haze-Fog-Dust-Smoke_Night_Default_StreetsideCafe-Tokyo
+286_Cloudy_Night_Default_StreetsideCafe-Tokyo
+
+—— 与现行版相同的 129 张（编号版文件名 → 现行版文件名）——
+01_Sunny_Day_Default_UrbanCityPark → sunny_day_default_1
+02_Sunny_Day_Default_MushroomHouse → sunny_day_default_2
+03_Sunny_Day_Default_LakeBeach → sunny_day_default_3
+04_Sunny_Day_Default_Hillside → sunny_day_default_4
+05_Sunny_Day_Default_Creek → sunny_day_default_5
+06_Sunny_Day_Default_WalkableUrbanStreet → sunny_day_default_6
+08_Sunny_Day_Default_MushroomHouse → sunny_day_default_7
+09_Sunny_Day_Default_LakeBeach → sunny_day_default_8
+10_Sunny_Day_Cold_UrbanCityPark → sunny_day_cold_1
+11_Sunny_Day_Cold_SculptureGarden → sunny_day_cold_2
+12_Sunny_Day_Cold_MushroomHouse → sunny_day_cold_3
+13_Sunny_Day_Cold_StreetSideCafe-Generic → sunny_day_cold_4
+15_Sunny_Day_Freezing_UrbanCityPark → sunny_day_freezing_1
+16_Sunny_Day_Freezing_UrbanCityPark → sunny_day_freezing_2
+17_Sunny_Day_Freezing_TrainStation → sunny_day_freezing_3
+20_Sunny_Day_Extreme_InsideFroggysHome → sunny_day_extreme_1
+21_Clear_Night_Default_TrainStation → clear_night_default_1
+22_Clear_Night_Default_Hillside → clear_night_default_2
+23_Clear_Night_Default_Hillside → clear_night_default_3
+24_Clear_Night_Default_MushroomHouse → clear_night_default_4
+25_Clear_Night_Default_UrbanCityPark → clear_night_default_5
+26_Clear_Night_Cold_Hillside → clear_night_cold_1
+27_Clear_Night_Cold_MushroomHouse → clear_night_cold_2
+28_Clear_Night_Freezing_MushroomHouse → clear_night_freezing_1
+29_Clear_Night_Freezing_MushroomHouse → clear_night_freezing_2
+31_Clear_Night_Extreme_InsideFroggysHome → clear_night_extreme_1
+32_Mostly-Sunny_Day_Default_LakeBeach → mostly_sunny_day_default_1
+33_Mostly-Sunny_Day_Default_Hillside → mostly_sunny_day_default_2
+34_Mostly-Sunny_Day_Default_Creek → mostly_sunny_day_default_3
+35_Mostly-Sunny_Day_Default_MushroomHouse → mostly_sunny_day_default_4
+36_Mostly-Sunny_Day_Default_SculptureGarden → mostly_sunny_day_default_5
+37_Mostly-Sunny_Day_Cold_UrbanCityPark → mostly_sunny_day_cold_1
+38_Mostly-Sunny_Day_Cold_StreetSideCafe-Generic → mostly_sunny_day_cold_2
+40_Mostly-Sunny_Day_Freezing_Hillside → mostly_sunny_day_freezing_1
+41_Mostly-Sunny_Day_Freezing_LakeBeach → mostly_sunny_day_freezing_2
+44_Mostly-Sunny_Day_Extreme_InsideFroggysHome → mostly_sunny_day_extreme_1
+45_Mostly-Clear_Night_Default_Hillside → mostly_clear_night_default_1
+46_Mostly-Clear_Night_Default_MushroomHouse → mostly_clear_night_default_2
+47_Mostly-Clear_Night_Default_Hillside → mostly_clear_night_default_3
+48_Mostly-Clear_Night_Cold_MushroomHouse → mostly_clear_night_cold_1
+49_Mostly-Clear_Night_Cold_Hillside → mostly_clear_night_cold_2
+50_Mostly-Clear_Night_Freezing_Hillside → mostly_clear_night_freezing_1
+51_Mostly-Clear_Night_Freezing_MushroomHouse → mostly_clear_night_freezing_2
+54_Mostly-Clear_Night_Extreme_InsideFroggysHome → mostly_clear_night_extreme_1
+55_Partly-Cloudy-Day_Default_UrbanCityPark → partly_cloudy_day_default_1
+56_Partly-Cloudy_Day_Default_Hillside → partly_cloudy_day_default_2
+57_Partly-Cloudy_Day_Default_SculptureGarden → partly_cloudy_day_default_3
+58_Partly-Cloudy_Day_Default_LakeBeach → partly_cloudy_day_default_4
+59_Partly-Cloudy_Day_Default_UrbanCityPark → partly_cloudy_day_default_5
+60_Partly-Cloudy_Day_Default_WalkableUrbanStreet → partly_cloudy_day_default_6
+62_Partly-Cloudy_Day_Default_TrainStation → partly_cloudy_day_default_7
+63_Partly-Cloudy_Day_Default_MushroomHouse → partly_cloudy_day_default_8
+64_Partly-Cloudy_Day_Cold_Creek → partly_cloudy_day_cold_1
+65_Partly-Cloudy_Day_Cold_Hillside → partly_cloudy_day_cold_2
+66_Partly-Cloudy_Day_Cold_UrbanCityPark → partly_cloudy_day_cold_3
+67_Partly-Cloudy_Day_Cold_StreetSideCafe-Generic → partly_cloudy_day_cold_4
+69_Partly-Cloudy_Day_Freezing_UrbanCityPark → partly_cloudy_day_freezing_1
+70_Partly-Cloudy_Day_Freezing_Creek → partly_cloudy_day_freezing_2
+71_Partly-Cloudy_Day_Freezing_StreetSideCafe-Generic → partly_cloudy_day_freezing_3
+74_Partly-Cloudy_Day_Extreme_InsideFroggysHome → partly_cloudy_day_extreme_1
+75_Partly-Cloudy_Night_Default_Hillside → partly_cloudy_night_default_1
+76_Partly-Cloudy_Night_Default_MushroomHouse → partly_cloudy_night_default_2
+77_Partly-Cloudy_Night_Default_StreetsideCafe-Generic → partly_cloudy_night_default_3
+79_Partly-Cloudy_Night_Default_Hillside → partly_cloudy_night_default_4
+80_Partly-Cloudy_Night_Default_TrainStation → partly_cloudy_night_default_5
+81_Partly-Cloudy_Night_Cold_Hillside → partly_cloudy_night_cold_1
+82_Partly-Cloudy_Night_Freezing_MushroomHouse → partly_cloudy_night_freezing_1
+84_Partly-Cloudy_Night_Extreme_InsideFroggysHome → partly_cloudy_night_extreme_1
+85_Mostly-Cloudy_Day_Default_SculptureGarden → mostly_cloudy_day_default_1
+86_Mostly-Cloudy_Day_Default_StreetSideCafe-Generic → mostly_cloudy_day_default_2
+88_Mostly-Cloudy_Day_Default_Creek → mostly_cloudy_day_default_3
+89_Mostly-Cloudy_Day_Default_UrbanCityPark → mostly_cloudy_day_default_4
+90_Mostly-Cloudy_Day_Default_MushroomHouse → mostly_cloudy_day_default_5
+91_Mostly-Cloudy_Day_Default_UrbanCityPark → mostly_cloudy_day_default_6
+92_Mostly-Cloudy_Day_Default_LakeBeach → mostly_cloudy_day_default_7
+93_Mostly-Cloudy_Day_Cold_StreetSideCafe-Generic → mostly_cloudy_day_cold_1
+95_Mostly-Cloudy_Day_Cold_Hillside → mostly_cloudy_day_cold_2
+96_Mostly-Cloudy_Day_Freezing_StreetSideCafe-Generic → mostly_cloudy_day_freezing_1
+98_Mostly-Cloudy_Day_Freezing_Creek → mostly_cloudy_day_freezing_2
+101_Mostly-Cloudy_Day_Extreme_InsideFroggysHome → mostly_cloudy_day_extreme_1
+102_Mostly-Cloudy_Night_Default_TrainStation → mostly_cloudy_night_default_1
+103_Mostly-Cloudy_Night_Default_StreetsideCafe-Generic → mostly_cloudy_night_default_2
+105_Mostly-Cloudy_Night_Default_Hillside → mostly_cloudy_night_default_3
+106_Mostly-Cloudy_Night_Default_MushroomHouse → mostly_cloudy_night_default_4
+107_Mostly-Cloudy_Night_Cold_TrainStation → mostly_cloudy_night_cold_1
+108_Mostly-Cloudy_Night_Cold_Hillside → mostly_cloudy_night_cold_2
+109_Mostly-Cloudy_Night_Freezing_UrbanCityPark → mostly_cloudy_night_freezing_1
+110_Mostly-Cloudy_Night_Freezing_MushroomHouse → mostly_cloudy_night_freezing_2
+112_Mostly-Cloudy_Night_Extreme_InsideFroggysHome → mostly_cloudy_night_extreme_1
+113_Cloudy_Day_Default_Hillside → cloudy_day_default_1
+114_Cloudy_Day_Default_SculptureGarden → cloudy_day_default_2
+115_Cloudy_Day_Default_LakeBeach → cloudy_day_default_3
+116_Cloudy_Day_Cold_Hillside → cloudy_day_cold_1
+117_Cloudy_Day_Cold_SculptureGarden → cloudy_day_cold_2
+118_Cloudy_Day_Cold_StreetSideCafe-Generic → cloudy_day_cold_3
+120_Cloudy_Day_Freezing_Hillside → cloudy_day_freezing_1
+122_Cloudy_Day_Extreme_InsideFroggysHome → cloudy_day_extreme_1
+123_Windy-Breezy_Day_Default_LakeBeach → windy_breezy_day_default_1
+124_Windy-Breezy_Day_Default_Creek → windy_breezy_day_default_2
+125_Windy-Breezy_Day_Default_UrbanCityPark → windy_breezy_day_default_3
+126_Windy-Breezy_Day_Cold_WalkableUrbanStreet → windy_breezy_day_cold_1
+128_Windy-Breezy_Day_Cold_Creek → windy_breezy_day_cold_2
+129_Windy-Breezy_Day_Cold_SculptureGarden → windy_breezy_day_cold_3
+130_Windy-Breezy_Day_Freezing_MushroomHouse → windy_breezy_day_freezing_1
+133_Windy-Breezy_Day_Extreme_InsideFroggysHome → windy_breezy_day_extreme_1
+263_Haze-Fog-Dust-Smoke_Day_Default_MushroomHouse → haze_fog_dust_smoke_day_default_1
+264_Haze-Fog-Dust-Smoke_Day_Default_StreetSideCafe-Generic → haze_fog_dust_smoke_day_default_2
+266_Haze-Fog-Dust-Smoke_Day_Default_UrbanCityPark → haze_fog_dust_smoke_day_default_3
+267_Haze-Fog-Dust-Smoke_Day_Default_SculptureGarden → haze_fog_dust_smoke_day_default_4
+268_Haze-Fog-Dust-Smoke_Day_Default_TrainStation → haze_fog_dust_smoke_day_default_5
+269_Haze-Fog-Dust-Smoke_Day_Cold_MushroomHouse → haze_fog_dust_smoke_day_cold_1
+270_Haze-Fog-Dust-Smoke_Day_Freezing_StreetSideCafe-Generic → haze_fog_dust_smoke_day_freezing_1
+273_Haze-Fog-Dust-Smoke_Day_Extreme_InsideFroggysHome → haze_fog_dust_smoke_day_extreme_1
+274_Haze-Fog-Dust-Smoke_Night_Default_MushroomHouse → haze_fog_dust_smoke_night_default_1
+275_Haze-Fog-Dust-Smoke_Night_Default_StreetsideCafe-Generic → haze_fog_dust_smoke_night_default_2
+277_Haze-Fog-Dust-Smoke_Night_Default_Hillside → haze_fog_dust_smoke_night_default_3
+278_Haze-Fog-Dust-Smoke_Night_Default_Hillside → haze_fog_dust_smoke_night_default_4
+279_Haze-Fog-Dust-Smoke_Night_Default_TrainStation → haze_fog_dust_smoke_night_default_5
+280_Haze-Fog-Dust-Smoke_Night_Cold_Hillside → haze_fog_dust_smoke_night_cold_1
+281_Haze-Fog-Dust-Smoke_Night_Freezing_MushroomHouse → haze_fog_dust_smoke_night_freezing_1
+283_Haze-Fog-Dust-Smoke_Night_Extreme_InsideFroggysHome → haze_fog_dust_smoke_night_extreme_1
+284_Cloudy_Night_Default_TrainStation → cloudy_night_default_1
+285_Cloudy_Night_Default_StreetsideCafe-Generic → cloudy_night_default_2
+287_Cloudy_Night_Default_Hillside → cloudy_night_default_3
+288_Cloudy_Night_Cold_TrainStation → cloudy_night_cold_1
+289_Cloudy_Night_Cold_Hillside → cloudy_night_cold_2
+290_Cloudy_Night_Freezing_UrbanCityPark → cloudy_night_freezing_1
+291_Cloudy_Night_Freezing_MushroomHouse → cloudy_night_freezing_2
+293_Cloudy_Night_Extreme_InsideFroggysHome → cloudy_night_extreme_1
+
+—— 没查到的 35 个编号 ——
+18–19（2 个）
+   前一张：17_Sunny_Day_Freezing_TrainStation
+   后一张：20_Sunny_Day_Extreme_InsideFroggysHome
+30
+   前一张：29_Clear_Night_Freezing_MushroomHouse
+   后一张：31_Clear_Night_Extreme_InsideFroggysHome
+42–43（2 个）
+   前一张：41_Mostly-Sunny_Day_Freezing_LakeBeach
+   后一张：44_Mostly-Sunny_Day_Extreme_InsideFroggysHome
+52–53（2 个）
+   前一张：51_Mostly-Clear_Night_Freezing_MushroomHouse
+   后一张：54_Mostly-Clear_Night_Extreme_InsideFroggysHome
+73
+   前一张：72_Partly-Cloudy_Day_Freezing_StreetSideCafe-Tokyo
+   后一张：74_Partly-Cloudy_Day_Extreme_InsideFroggysHome
+83
+   前一张：82_Partly-Cloudy_Night_Freezing_MushroomHouse
+   后一张：84_Partly-Cloudy_Night_Extreme_InsideFroggysHome
+99–100（2 个）
+   前一张：98_Mostly-Cloudy_Day_Freezing_Creek
+   后一张：101_Mostly-Cloudy_Day_Extreme_InsideFroggysHome
+111
+   前一张：110_Mostly-Cloudy_Night_Freezing_MushroomHouse
+   后一张：112_Mostly-Cloudy_Night_Extreme_InsideFroggysHome
+121
+   前一张：120_Cloudy_Day_Freezing_Hillside
+   后一张：122_Cloudy_Day_Extreme_InsideFroggysHome
+131–132（2 个）
+   前一张：130_Windy-Breezy_Day_Freezing_MushroomHouse
+   后一张：133_Windy-Breezy_Day_Extreme_InsideFroggysHome
+143
+   前一张：142_Light-Rain_Day_Extreme_InsideFroggysHome
+   后一张：144_Light-Rain_Night_Default_TrainStation
+182
+   前一张：181_Thunderstorms_Day_Cold_WalkableUrbanStreet
+   后一张：183_Thunderstorms_Day_Cold_StreetSideCafe-Tokyo
+206–220（15 个）
+   前一张：205_Hail-Rain-Sleet_Night_Extreme_InsideFroggysHome
+   后一张：221_Light-Snow_Day_Default_StreetSideCafe-Generic
+272
+   前一张：271_Haze-Fog-Dust-Smoke_Day_Freezing_StreetSideCafe-Tokyo
+   后一张：273_Haze-Fog-Dust-Smoke_Day_Extreme_InsideFroggysHome
+282
+   前一张：281_Haze-Fog-Dust-Smoke_Night_Freezing_MushroomHouse
+   后一张：283_Haze-Fog-Dust-Smoke_Night_Extreme_InsideFroggysHome
+292
+   前一张：291_Cloudy_Night_Freezing_MushroomHouse
+   后一张：293_Cloudy_Night_Extreme_InsideFroggysHome
+
+—— 缺号结论（如实）——
+本轮把缺号从 69 个补到剩 35 个，新找到 34 张：31 张东京咖啡馆版，3 张普通场景（191、261、262）。其中 7 张是因为谷歌把天气名写成了别的拼法才一直没猜中：165/167/171 写成 Medium-Heavy-Rain，240 写成 Medium-Heavy-Snow，191 写成 Thunderstorm，261 写成 Rain_And_Snow，262 写成 Rain-And-Snow。
+剩下 35 个号没查到，不能证明谷歌一定没放，只能说公开渠道都没有、按规律猜也猜不中。证据：
+1. 位置有规律：18 个号都紧挨在各天气“极端档（青蛙躲屋里）”那张的前面，15 个号（206–220）连成一片夹在“冰雹夜晚”和“小雪白天”之间，另 2 个（143、182）在雨/雷暴段里。像是制作时预留或后来撤掉的位置。
+2. 现行版（已证全的 219 张）里，这些位置对应的天气×时段×温度档张数，和编号版已知的张数对得上（只差东京版），没有多出来的图可以对应这些缺号。
+3. 制作方 Oddfellows 官网写这套一共 283 张插画，而编号排到 293，说明本来就有号是空的。
+4. 网页存档（Wayback）收录的 40 个地址、bignutty 仓库同步的 216 个文件名，全部在我们已有的里面，没有一个落在缺号上；urlscan 无记录。
+5. 按规律试了约 350 万个地址都是“不存在”：邻号天气的各种写法和错字（少字母、多字母、大小写、横线下划线互换、单复数）× 白天/夜晚 × 常温/冷/冰冻/极端及几十种别的冷热档叫法 × 全部 13 个地点写法及带城市/季节后缀的写法；2.3 万个城市名和常用词当咖啡馆后缀；15 万个两词组合当新地点名；206–220 段另试了 130 多种冬季天气名。全程没有被限流。
+另：现行版目录下“第 18 个天气名”试了 86 个天气词的一词、两词、三词全部排列（约 125 万个地址），只命中已知的 17 个，没有新的。
+其它尺寸：编号版只有 sm_l（1944×320）和 l（1312×320）两个目录；现行版只有 standard（1944×320）和 size_optimized（1296×213 压缩小图，同图不另存）。v3、tablet、desktop、方图、竖图等 10 万个目录名组合都不存在。
+
 附：新版_小游戏/ 164 张 —— Froggy's World 小游戏的公开素材（精灵图、道具、地块、头像等），按游戏代码里的素材名命名；名字以“未命名_”开头的是代码里没给名字的。
+
+—— 2026-11-29 00:40 更正（以这段为准）——
+上面说“只有 17 种天气、没有第 18 个”是错的：后来找到了第 18 种天气“风雨”（rain_and_wind）。
+现行版多 12 张：白天 常温4、冷1、极端1；夜晚 常温3、冷2、极端1。现行版合计 231 张、18 种天气。
+编号版 206–220 这一片就是“风雨”，15 个号找到 14 个（缺 209）。编号版独有合计 143 张，缺号剩 21 个。
+既然漏过一种天气名，就不能再说“天气名一定全了”；还在按“某某_and_某某”的拼法继续试。
