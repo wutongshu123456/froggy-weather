@@ -1,0 +1,878 @@
+{
+"clear_night_cold_1": {
+"x": 218,
+"c": "24466f"
+},
+"clear_night_cold_2": {
+"x": 218,
+"c": "3a4f5e"
+},
+"clear_night_default_1": {
+"x": 218,
+"c": "333b53"
+},
+"clear_night_default_2": {
+"x": 218,
+"c": "1a3955"
+},
+"clear_night_default_3": {
+"x": 218,
+"c": "143455"
+},
+"clear_night_default_4": {
+"x": 218,
+"c": "2a3f48"
+},
+"clear_night_default_5": {
+"x": 218,
+"c": "173b54"
+},
+"clear_night_extreme_1": {
+"x": 218,
+"c": "314255"
+},
+"clear_night_freezing_1": {
+"x": 218,
+"c": "1a6494"
+},
+"clear_night_freezing_2": {
+"x": 218,
+"c": "26678f"
+},
+"cloudy_day_cold_1": {
+"x": 218,
+"c": "ccd3ce"
+},
+"cloudy_day_cold_2": {
+"x": 218,
+"c": "bfcdc8"
+},
+"cloudy_day_cold_3": {
+"x": 218,
+"c": "bac3be"
+},
+"cloudy_day_default_1": {
+"x": 218,
+"c": "ced4cf"
+},
+"cloudy_day_default_2": {
+"x": 218,
+"c": "c3ccc7"
+},
+"cloudy_day_default_3": {
+"x": 218,
+"c": "9baaa4"
+},
+"cloudy_day_extreme_1": {
+"x": 218,
+"c": "c5cdce"
+},
+"cloudy_day_freezing_1": {
+"x": 218,
+"c": "cdd3d1"
+},
+"cloudy_night_cold_1": {
+"x": 218,
+"c": "263c5e"
+},
+"cloudy_night_cold_2": {
+"x": 218,
+"c": "203a5e"
+},
+"cloudy_night_default_1": {
+"x": 218,
+"c": "243d5a"
+},
+"cloudy_night_default_2": {
+"x": 218,
+"c": "474c56"
+},
+"cloudy_night_default_3": {
+"x": 218,
+"c": "1b3451"
+},
+"cloudy_night_extreme_1": {
+"x": 218,
+"c": "2b3c61"
+},
+"cloudy_night_freezing_1": {
+"x": 218,
+"c": "154d7d"
+},
+"cloudy_night_freezing_2": {
+"x": 218,
+"c": "21457a"
+},
+"hail_rain_sleet_day_default_1": {
+"x": 218,
+"c": "c5cdcd"
+},
+"hail_rain_sleet_day_extreme_1": {
+"x": 218,
+"c": "bbc8cd"
+},
+"hail_rain_sleet_day_freezing_1": {
+"x": 218,
+"c": "c5cbbf"
+},
+"hail_rain_sleet_day_freezing_2": {
+"x": 218,
+"c": "b2c4ca"
+},
+"hail_rain_sleet_night_default_1": {
+"x": 218,
+"c": "274776"
+},
+"hail_rain_sleet_night_extreme_1": {
+"x": 218,
+"c": "263c63"
+},
+"hail_rain_sleet_night_freezing_1": {
+"x": 218,
+"c": "1f4d92"
+},
+"haze_fog_dust_smoke_day_cold_1": {
+"x": 218,
+"c": "acd1b9"
+},
+"haze_fog_dust_smoke_day_default_1": {
+"x": 218,
+"c": "bbc5ad"
+},
+"haze_fog_dust_smoke_day_default_2": {
+"x": 218,
+"c": "b2b6a7"
+},
+"haze_fog_dust_smoke_day_default_3": {
+"x": 218,
+"c": "a2bead"
+},
+"haze_fog_dust_smoke_day_default_4": {
+"x": 218,
+"c": "99a5b4"
+},
+"haze_fog_dust_smoke_day_default_5": {
+"x": 218,
+"c": "b3b7b6"
+},
+"haze_fog_dust_smoke_day_extreme_1": {
+"x": 218,
+"c": "ced5cc"
+},
+"haze_fog_dust_smoke_day_freezing_1": {
+"x": 218,
+"c": "acbaad"
+},
+"haze_fog_dust_smoke_night_cold_1": {
+"x": 218,
+"c": "304c66"
+},
+"haze_fog_dust_smoke_night_default_1": {
+"x": 218,
+"c": "344b58"
+},
+"haze_fog_dust_smoke_night_default_2": {
+"x": 218,
+"c": "465055"
+},
+"haze_fog_dust_smoke_night_default_3": {
+"x": 218,
+"c": "294863"
+},
+"haze_fog_dust_smoke_night_default_4": {
+"x": 218,
+"c": "314d67"
+},
+"haze_fog_dust_smoke_night_default_5": {
+"x": 218,
+"c": "303f57"
+},
+"haze_fog_dust_smoke_night_extreme_1": {
+"x": 218,
+"c": "445363"
+},
+"haze_fog_dust_smoke_night_freezing_1": {
+"x": 218,
+"c": "266f9c"
+},
+"light_rain_day_cold_1": {
+"x": 218,
+"c": "c4cecc"
+},
+"light_rain_day_cold_2": {
+"x": 218,
+"c": "b0d1d5"
+},
+"light_rain_day_cold_3": {
+"x": 218,
+"c": "84a7b1"
+},
+"light_rain_day_default_1": {
+"x": 218,
+"c": "8aa5a4"
+},
+"light_rain_day_default_2": {
+"x": 218,
+"c": "c6cecc"
+},
+"light_rain_day_default_3": {
+"x": 218,
+"c": "c7c6b8"
+},
+"light_rain_day_default_4": {
+"x": 218,
+"c": "c1c9c7"
+},
+"light_rain_day_extreme_1": {
+"x": 218,
+"c": "c4d1d6"
+},
+"light_rain_night_cold_1": {
+"x": 218,
+"c": "234474"
+},
+"light_rain_night_cold_2": {
+"x": 218,
+"c": "49505d"
+},
+"light_rain_night_cold_3": {
+"x": 218,
+"c": "234474"
+},
+"light_rain_night_default_1": {
+"x": 218,
+"c": "1f335a"
+},
+"light_rain_night_default_2": {
+"x": 218,
+"c": "243a5c"
+},
+"light_rain_night_default_3": {
+"x": 218,
+"c": "28384d"
+},
+"light_rain_night_default_4": {
+"x": 218,
+"c": "243b60"
+},
+"light_rain_night_extreme_1": {
+"x": 218,
+"c": "243a61"
+},
+"light_snow_day_default_1": {
+"x": 218,
+"c": "cacac3"
+},
+"light_snow_day_default_2": {
+"x": 218,
+"c": "ced5dd"
+},
+"light_snow_day_default_3": {
+"x": 218,
+"c": "ccd4db"
+},
+"light_snow_day_default_4": {
+"x": 218,
+"c": "ced5d0"
+},
+"light_snow_day_extreme_1": {
+"x": 218,
+"c": "c8cfd6"
+},
+"light_snow_night_default_1": {
+"x": 218,
+"c": "2c3f61"
+},
+"light_snow_night_default_2": {
+"x": 218,
+"c": "1d3654"
+},
+"light_snow_night_default_3": {
+"x": 218,
+"c": "4c525c"
+},
+"light_snow_night_extreme_1": {
+"x": 218,
+"c": "2d4161"
+},
+"medium_heavy_rain_day_cold_1": {
+"x": 218,
+"c": "bac3c0"
+},
+"medium_heavy_rain_day_cold_2": {
+"x": 218,
+"c": "81a4b0"
+},
+"medium_heavy_rain_day_cold_3": {
+"x": 218,
+"c": "9fa7ad"
+},
+"medium_heavy_rain_day_default_1": {
+"x": 218,
+"c": "c3cac8"
+},
+"medium_heavy_rain_day_default_2": {
+"x": 218,
+"c": "c1c8c7"
+},
+"medium_heavy_rain_day_default_3": {
+"x": 218,
+"c": "cdd5cf"
+},
+"medium_heavy_rain_day_default_4": {
+"x": 218,
+"c": "bcc9ce"
+},
+"medium_heavy_rain_day_extreme_1": {
+"x": 218,
+"c": "bac7cc"
+},
+"medium_heavy_rain_night_cold_1": {
+"x": 218,
+"c": "26416a"
+},
+"medium_heavy_rain_night_cold_2": {
+"x": 218,
+"c": "26416a"
+},
+"medium_heavy_rain_night_cold_3": {
+"x": 218,
+"c": "4a515e"
+},
+"medium_heavy_rain_night_default_1": {
+"x": 218,
+"c": "1f345b"
+},
+"medium_heavy_rain_night_default_2": {
+"x": 218,
+"c": "283d5f"
+},
+"medium_heavy_rain_night_default_3": {
+"x": 218,
+"c": "4a505b"
+},
+"medium_heavy_rain_night_default_4": {
+"x": 218,
+"c": "4a505b"
+},
+"medium_heavy_rain_night_extreme_1": {
+"x": 218,
+"c": "233961"
+},
+"medium_heavy_snow_day_default_1": {
+"x": 218,
+"c": "cbccc5"
+},
+"medium_heavy_snow_day_default_2": {
+"x": 218,
+"c": "c1cfcb"
+},
+"medium_heavy_snow_day_default_3": {
+"x": 218,
+"c": "d3d9df"
+},
+"medium_heavy_snow_day_default_4": {
+"x": 218,
+"c": "afc7cb"
+},
+"medium_heavy_snow_day_extreme_1": {
+"x": 218,
+"c": "c9cfd7"
+},
+"medium_heavy_snow_night_default_1": {
+"x": 218,
+"c": "2d4062"
+},
+"medium_heavy_snow_night_default_2": {
+"x": 218,
+"c": "4e545e"
+},
+"medium_heavy_snow_night_default_3": {
+"x": 218,
+"c": "283e5f"
+},
+"medium_heavy_snow_night_extreme_1": {
+"x": 218,
+"c": "2e4262"
+},
+"mostly_clear_night_cold_1": {
+"x": 218,
+"c": "344764"
+},
+"mostly_clear_night_cold_2": {
+"x": 218,
+"c": "1b3956"
+},
+"mostly_clear_night_default_1": {
+"x": 218,
+"c": "143354"
+},
+"mostly_clear_night_default_2": {
+"x": 218,
+"c": "233951"
+},
+"mostly_clear_night_default_3": {
+"x": 218,
+"c": "143356"
+},
+"mostly_clear_night_extreme_1": {
+"x": 218,
+"c": "24385a"
+},
+"mostly_clear_night_freezing_1": {
+"x": 218,
+"c": "142e4a"
+},
+"mostly_clear_night_freezing_2": {
+"x": 218,
+"c": "14458a"
+},
+"mostly_cloudy_day_cold_1": {
+"x": 218,
+"c": "d0d6c6"
+},
+"mostly_cloudy_day_cold_2": {
+"x": 218,
+"c": "b2ced6"
+},
+"mostly_cloudy_day_default_1": {
+"x": 218,
+"c": "9ebfbc"
+},
+"mostly_cloudy_day_default_2": {
+"x": 218,
+"c": "d0d5c4"
+},
+"mostly_cloudy_day_default_3": {
+"x": 218,
+"c": "a7bac2"
+},
+"mostly_cloudy_day_default_4": {
+"x": 218,
+"c": "86aea9"
+},
+"mostly_cloudy_day_default_5": {
+"x": 218,
+"c": "bfd1d5"
+},
+"mostly_cloudy_day_default_6": {
+"x": 218,
+"c": "88afaa"
+},
+"mostly_cloudy_day_default_7": {
+"x": 218,
+"c": "86a1a1"
+},
+"mostly_cloudy_day_extreme_1": {
+"x": 218,
+"c": "c6d4d9"
+},
+"mostly_cloudy_day_freezing_1": {
+"x": 218,
+"c": "d2d9cb"
+},
+"mostly_cloudy_day_freezing_2": {
+"x": 218,
+"c": "b3c5ce"
+},
+"mostly_cloudy_night_cold_1": {
+"x": 218,
+"c": "324767"
+},
+"mostly_cloudy_night_cold_2": {
+"x": 218,
+"c": "153453"
+},
+"mostly_cloudy_night_default_1": {
+"x": 218,
+"c": "283e5f"
+},
+"mostly_cloudy_night_default_2": {
+"x": 218,
+"c": "44545e"
+},
+"mostly_cloudy_night_default_3": {
+"x": 218,
+"c": "163653"
+},
+"mostly_cloudy_night_default_4": {
+"x": 218,
+"c": "253757"
+},
+"mostly_cloudy_night_extreme_1": {
+"x": 218,
+"c": "2a3a5f"
+},
+"mostly_cloudy_night_freezing_1": {
+"x": 218,
+"c": "0f3b79"
+},
+"mostly_cloudy_night_freezing_2": {
+"x": 218,
+"c": "20447b"
+},
+"mostly_sunny_day_cold_1": {
+"x": 218,
+"c": "7fc0c6"
+},
+"mostly_sunny_day_cold_2": {
+"x": 218,
+"c": "c6d5c8"
+},
+"mostly_sunny_day_default_1": {
+"x": 218,
+"c": "82abb5"
+},
+"mostly_sunny_day_default_2": {
+"x": 218,
+"c": "b0d4d6"
+},
+"mostly_sunny_day_default_3": {
+"x": 218,
+"c": "b7c9d4"
+},
+"mostly_sunny_day_default_4": {
+"x": 218,
+"c": "b4dadc"
+},
+"mostly_sunny_day_default_5": {
+"x": 218,
+"c": "acd1d5"
+},
+"mostly_sunny_day_extreme_1": {
+"x": 218,
+"c": "addbde"
+},
+"mostly_sunny_day_freezing_1": {
+"x": 218,
+"c": "b8dee0"
+},
+"mostly_sunny_day_freezing_2": {
+"x": 218,
+"c": "94bdbb"
+},
+"partly_cloudy_day_cold_1": {
+"x": 218,
+"c": "a2c0cd"
+},
+"partly_cloudy_day_cold_2": {
+"x": 218,
+"c": "accfdc"
+},
+"partly_cloudy_day_cold_3": {
+"x": 218,
+"c": "7bb7be"
+},
+"partly_cloudy_day_cold_4": {
+"x": 218,
+"c": "c4d3c3"
+},
+"partly_cloudy_day_default_1": {
+"x": 218,
+"c": "8bb6b6"
+},
+"partly_cloudy_day_default_2": {
+"x": 218,
+"c": "accece"
+},
+"partly_cloudy_day_default_3": {
+"x": 218,
+"c": "b5d0d7"
+},
+"partly_cloudy_day_default_4": {
+"x": 218,
+"c": "87a8b0"
+},
+"partly_cloudy_day_default_5": {
+"x": 218,
+"c": "86b4b0"
+},
+"partly_cloudy_day_default_6": {
+"x": 218,
+"c": "bcbfb6"
+},
+"partly_cloudy_day_default_7": {
+"x": 218,
+"c": "abcad5"
+},
+"partly_cloudy_day_default_8": {
+"x": 218,
+"c": "aed0d3"
+},
+"partly_cloudy_day_extreme_1": {
+"x": 218,
+"c": "a6d2d5"
+},
+"partly_cloudy_day_freezing_1": {
+"x": 218,
+"c": "87c2cc"
+},
+"partly_cloudy_day_freezing_2": {
+"x": 218,
+"c": "b4cad2"
+},
+"partly_cloudy_day_freezing_3": {
+"x": 218,
+"c": "c7d7ca"
+},
+"partly_cloudy_night_cold_1": {
+"x": 218,
+"c": "1b3855"
+},
+"partly_cloudy_night_default_1": {
+"x": 218,
+"c": "163653"
+},
+"partly_cloudy_night_default_2": {
+"x": 218,
+"c": "233555"
+},
+"partly_cloudy_night_default_3": {
+"x": 218,
+"c": "3c4f59"
+},
+"partly_cloudy_night_default_4": {
+"x": 218,
+"c": "113a59"
+},
+"partly_cloudy_night_default_5": {
+"x": 218,
+"c": "243e5d"
+},
+"partly_cloudy_night_extreme_1": {
+"x": 218,
+"c": "23375b"
+},
+"partly_cloudy_night_freezing_1": {
+"x": 218,
+"c": "1d4277"
+},
+"rain_and_snow_mix_day_cold_1": {
+"x": 218,
+"c": "83a7b3"
+},
+"rain_and_snow_mix_day_default_1": {
+"x": 218,
+"c": "ced6dd"
+},
+"rain_and_snow_mix_day_extreme_1": {
+"x": 218,
+"c": "c8cfd7"
+},
+"rain_and_snow_mix_day_freezing_1": {
+"x": 218,
+"c": "ced6dd"
+},
+"rain_and_snow_mix_night_default_1": {
+"x": 218,
+"c": "4e5764"
+},
+"rain_and_snow_mix_night_extreme_1": {
+"x": 218,
+"c": "253b62"
+},
+"rain_and_snow_mix_night_freezing_1": {
+"x": 218,
+"c": "2e4163"
+},
+"rain_and_snow_mix_night_freezing_2": {
+"x": 218,
+"c": "2e4163"
+},
+"snow_and_wind_day_default_1": {
+"x": 218,
+"c": "cbcbc4"
+},
+"snow_and_wind_day_default_2": {
+"x": 218,
+"c": "adc6c9"
+},
+"snow_and_wind_day_default_3": {
+"x": 218,
+"c": "ccd5cf"
+},
+"snow_and_wind_day_default_4": {
+"x": 218,
+"c": "c8d1cf"
+},
+"snow_and_wind_day_extreme_1": {
+"x": 218,
+"c": "cad1d8"
+},
+"snow_and_wind_night_default_1": {
+"x": 218,
+"c": "2e4264"
+},
+"snow_and_wind_night_default_2": {
+"x": 218,
+"c": "505761"
+},
+"snow_and_wind_night_default_3": {
+"x": 218,
+"c": "2c4461"
+},
+"snow_and_wind_night_extreme_1": {
+"x": 218,
+"c": "304566"
+},
+"sunny_day_cold_1": {
+"x": 218,
+"c": "8bc1bc"
+},
+"sunny_day_cold_2": {
+"x": 218,
+"c": "a1d2d9"
+},
+"sunny_day_cold_3": {
+"x": 218,
+"c": "83cfd8"
+},
+"sunny_day_cold_4": {
+"x": 218,
+"c": "c3d7ca"
+},
+"sunny_day_default_1": {
+"x": 218,
+"c": "8bc1bd"
+},
+"sunny_day_default_2": {
+"x": 218,
+"c": "badce5"
+},
+"sunny_day_default_3": {
+"x": 218,
+"c": "83abb8"
+},
+"sunny_day_default_4": {
+"x": 218,
+"c": "b0d5d8"
+},
+"sunny_day_default_5": {
+"x": 218,
+"c": "bbd1dc"
+},
+"sunny_day_default_6": {
+"x": 218,
+"c": "b6bdb2"
+},
+"sunny_day_default_7": {
+"x": 218,
+"c": "b0d8da"
+},
+"sunny_day_default_8": {
+"x": 218,
+"c": "7fa9b3"
+},
+"sunny_day_extreme_1": {
+"x": 218,
+"c": "aedde0"
+},
+"sunny_day_freezing_1": {
+"x": 218,
+"c": "8fc7d3"
+},
+"sunny_day_freezing_2": {
+"x": 218,
+"c": "8cc8d3"
+},
+"sunny_day_freezing_3": {
+"x": 218,
+"c": "aad1e0"
+},
+"thunderstorms_day_cold_1": {
+"x": 218,
+"c": "6a9cbb"
+},
+"thunderstorms_day_cold_2": {
+"x": 218,
+"c": "7c93aa"
+},
+"thunderstorms_day_cold_3": {
+"x": 218,
+"c": "96b7bd"
+},
+"thunderstorms_day_default_1": {
+"x": 218,
+"c": "a2b7c2"
+},
+"thunderstorms_day_default_2": {
+"x": 218,
+"c": "b1b8af"
+},
+"thunderstorms_day_default_3": {
+"x": 218,
+"c": "909191"
+},
+"thunderstorms_day_default_4": {
+"x": 218,
+"c": "a2b7c2"
+},
+"thunderstorms_day_extreme_1": {
+"x": 218,
+"c": "afc4ce"
+},
+"thunderstorms_night_cold_1": {
+"x": 218,
+"c": "1f324a"
+},
+"thunderstorms_night_cold_2": {
+"x": 218,
+"c": "555b65"
+},
+"thunderstorms_night_cold_3": {
+"x": 218,
+"c": "284268"
+},
+"thunderstorms_night_default_1": {
+"x": 218,
+"c": "233a53"
+},
+"thunderstorms_night_default_2": {
+"x": 218,
+"c": "233a53"
+},
+"thunderstorms_night_default_3": {
+"x": 218,
+"c": "545a62"
+},
+"thunderstorms_night_default_4": {
+"x": 218,
+"c": "223746"
+},
+"thunderstorms_night_extreme_1": {
+"x": 218,
+"c": "2a3e56"
+},
+"windy_breezy_day_cold_1": {
+"x": 218,
+"c": "b0bec1"
+},
+"windy_breezy_day_cold_2": {
+"x": 218,
+"c": "aabbc5"
+},
+"windy_breezy_day_cold_3": {
+"x": 218,
+"c": "b1d9df"
+},
+"windy_breezy_day_default_1": {
+"x": 218,
+"c": "9ec0c0"
+},
+"windy_breezy_day_default_2": {
+"x": 218,
+"c": "b8bec3"
+},
+"windy_breezy_day_default_3": {
+"x": 218,
+"c": "93b8b2"
+},
+"windy_breezy_day_extreme_1": {
+"x": 218,
+"c": "d1e3ea"
+},
+"windy_breezy_day_freezing_1": {
+"x": 218,
+"c": "a9dae3"
+}
+}
