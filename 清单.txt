@@ -1,0 +1,63 @@
+谷歌 2026 新版青蛙（Froggy）天气图清单
+总数：219 张（全部 1944×320 PNG）
+地址规律：https://www.gstatic.com/weather/froggy/standard/<天气>_<day|night>_<default|cold|freezing|extreme>_<序号>.png
+温度档：default 常温、cold 冷、freezing 冰冻、extreme 极端（青蛙躲在屋里）
+核对方式：17 个天气 × 白天/夜晚 × 4 档，每档序号从 0 试到 15，存在的序号全部连续、已全部下载；0 表示试过不存在。
+
+天气 | 时段 | 常温 | 冷 | 冰冻 | 极端 | 小计
+sunny（晴） | day | 8 | 4 | 3 | 1 | 16
+sunny（晴） | night | 无（谷歌没出这个时段）
+  → sunny 合计 16
+mostly_sunny（大部晴） | day | 5 | 2 | 2 | 1 | 10
+mostly_sunny（大部晴） | night | 无（谷歌没出这个时段）
+  → mostly_sunny 合计 10
+partly_cloudy（局部多云） | day | 8 | 4 | 3 | 1 | 16
+partly_cloudy（局部多云） | night | 5 | 1 | 1 | 1 | 8
+  → partly_cloudy 合计 24
+mostly_cloudy（大部多云） | day | 7 | 2 | 2 | 1 | 12
+mostly_cloudy（大部多云） | night | 4 | 2 | 2 | 1 | 9
+  → mostly_cloudy 合计 21
+cloudy（阴） | day | 3 | 3 | 1 | 1 | 8
+cloudy（阴） | night | 3 | 2 | 2 | 1 | 8
+  → cloudy 合计 16
+clear（夜晴） | day | 无（谷歌没出这个时段）
+clear（夜晴） | night | 5 | 2 | 2 | 1 | 10
+  → clear 合计 10
+mostly_clear（夜间大部晴） | day | 无（谷歌没出这个时段）
+mostly_clear（夜间大部晴） | night | 3 | 2 | 2 | 1 | 8
+  → mostly_clear 合计 8
+windy_breezy（有风） | day | 3 | 3 | 1 | 1 | 8
+windy_breezy（有风） | night | 无（谷歌没出这个时段）
+  → windy_breezy 合计 8
+haze_fog_dust_smoke（雾霾沙尘烟） | day | 5 | 1 | 1 | 1 | 8
+haze_fog_dust_smoke（雾霾沙尘烟） | night | 5 | 1 | 1 | 1 | 8
+  → haze_fog_dust_smoke 合计 16
+light_rain（小雨） | day | 4 | 3 | 0 | 1 | 8
+light_rain（小雨） | night | 4 | 3 | 0 | 1 | 8
+  → light_rain 合计 16
+medium_heavy_rain（中到大雨） | day | 4 | 3 | 0 | 1 | 8
+medium_heavy_rain（中到大雨） | night | 4 | 3 | 0 | 1 | 8
+  → medium_heavy_rain 合计 16
+thunderstorms（雷暴） | day | 4 | 3 | 0 | 1 | 8
+thunderstorms（雷暴） | night | 4 | 3 | 0 | 1 | 8
+  → thunderstorms 合计 16
+hail_rain_sleet（冰雹/冻雨/雨夹冰） | day | 1 | 0 | 2 | 1 | 4
+hail_rain_sleet（冰雹/冻雨/雨夹冰） | night | 1 | 0 | 1 | 1 | 3
+  → hail_rain_sleet 合计 7
+rain_and_snow_mix（雨夹雪） | day | 1 | 1 | 1 | 1 | 4
+rain_and_snow_mix（雨夹雪） | night | 1 | 0 | 2 | 1 | 4
+  → rain_and_snow_mix 合计 8
+light_snow（小雪） | day | 4 | 0 | 0 | 1 | 5
+light_snow（小雪） | night | 3 | 0 | 0 | 1 | 4
+  → light_snow 合计 9
+medium_heavy_snow（中到大雪） | day | 4 | 0 | 0 | 1 | 5
+medium_heavy_snow（中到大雪） | night | 3 | 0 | 0 | 1 | 4
+  → medium_heavy_snow 合计 9
+snow_and_wind（风雪） | day | 4 | 0 | 0 | 1 | 5
+snow_and_wind（风雪） | night | 3 | 0 | 0 | 1 | 4
+  → snow_and_wind 合计 9
+
+总计 219 张
+
+附：新版_早期编号版独有/ 95 张 —— 谷歌另一套地址（weather/froggie/v2/mobile/sm_l/编号_天气_时段_温度_地点.png）里与上面不重复的图：多为同场景但没画雨雪线的干净版，另有几张现行目录没有的场景。
+附：新版_小游戏/ 164 张 —— Froggy's World 小游戏的公开素材（精灵图、道具、地块、头像等），按游戏代码里的素材名命名；名字以“未命名_”开头的是代码里没给名字的。
