@@ -7,7 +7,7 @@
 // 钥匙不写在这个文件里：第一次在 Scriptable 里点运行时会弹框让你粘贴，
 // 之后存在手机的钥匙串里，别人拿到这个文件也看不到。
 // 青蛙图：2026 新版小青蛙（厚涂那套，图是谷歌的），从你自己的 GitHub 仓库
-//   wutongshu123456/froggy-weather 的 w2 文件夹取（219 张，上面是天、下面是整幅场景，青蛙小小的站在下面）。
+//   wutongshu123456/froggy-weather 的 w2 文件夹取（231 张，上面是天、下面是整幅场景，青蛙小小的站在下面）。
 // 第一次在 Scriptable 里运行时一次全下到手机里；之后小组件只用手机里的图，不再连 GitHub。
 // 按 天气 + 白天黑夜 + 冷不冷 挑图：10 度以下换“冷”的那组，0 度以下换“冰冻”的那组，暴雨暴雪用躲进蘑菇屋的那组。
 // 在 Scriptable 里运行会出菜单：预览 / 重新下载青蛙图 / 换彩云钥匙。
@@ -105,6 +105,12 @@ const FROGX = {
   "rain_and_snow_mix_night_default": [510],
   "rain_and_snow_mix_night_extreme": [510],
   "rain_and_snow_mix_night_freezing": [510, 510],
+  "rain_and_wind_day_cold": [336],
+  "rain_and_wind_day_default": [510, 510, 401, 510],
+  "rain_and_wind_day_extreme": [510],
+  "rain_and_wind_night_cold": [510, 510],
+  "rain_and_wind_night_default": [510, 396, 510],
+  "rain_and_wind_night_extreme": [510],
   "snow_and_wind_day_default": [510, 510, 429, 500],
   "snow_and_wind_day_extreme": [510],
   "snow_and_wind_night_default": [510, 510, 499],
@@ -128,7 +134,7 @@ const COUNTS = {};
 for (const g0 in FROGX) COUNTS[g0] = FROGX[g0].length;
 
 // 彩云的天气代号 → [青蛙图的天气名, 中文说法, 是不是极端天气]
-function describe(sky, isDay, cloud) {
+function describe(sky, isDay, cloud, wind) {
   const k = String(sky || "");
   const c = isNum(cloud) ? cloud : -1;
   if (k.indexOf("CLEAR") === 0) {
@@ -143,6 +149,8 @@ function describe(sky, isDay, cloud) {
   if (k === "FOG") return ["haze_fog_dust_smoke", "雾"];
   if (k === "DUST") return ["haze_fog_dust_smoke", "浮尘"];
   if (k === "SAND") return ["haze_fog_dust_smoke", "沙尘"];
+  // 彩云没有“雨+风”的代号：下雨且风大（≥30 km/h）时用风雨组（阈值可调）
+  if ((k === "LIGHT_RAIN" || k === "MODERATE_RAIN" || k === "HEAVY_RAIN") && isNum(wind) && wind >= 30) return ["rain_and_wind", "风雨"];
   if (k === "LIGHT_RAIN") return ["light_rain", "小雨"];
   if (k === "MODERATE_RAIN") return ["medium_heavy_rain", "中雨"];
   if (k === "HEAVY_RAIN") return ["medium_heavy_rain", "大雨"];
@@ -277,6 +285,7 @@ async function getWeather() {
         const w = {
           temp: rt.temperature,
           feel: isNum(rt.apparent_temperature) ? rt.apparent_temperature : rt.temperature,
+          wind: rt.wind && isNum(rt.wind.speed) ? rt.wind.speed : null,
           sky: rt.skycon, cloud: rt.cloudrate, max: max, min: min, full: full, at: hm(now), day: today,
         };
         const tm = dts[1];
@@ -398,7 +407,7 @@ async function build() {
   if (res.w) {
     const c = res.w;
     const day = isDaytime(new Date(), LAT, LON);
-    const d = describe(c.sky, day, c.cloud);
+    const d = describe(c.sky, day, c.cloud, c.wind);
     kind = pickGroup(d[0], day, c.temp, d[2]);
     cond = d[1];
     temp = rnd(c.temp) + "°";
