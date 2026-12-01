@@ -7,7 +7,7 @@
 // 钥匙不写在这个文件里：第一次在 Scriptable 里点运行时会弹框让你粘贴，
 // 之后存在手机的钥匙串里，别人拿到这个文件也看不到。
 // 青蛙图：2026 新版小青蛙（厚涂那套，图是谷歌的），从你自己的 GitHub 仓库
-//   wutongshu123456/froggy-weather 的 w3 文件夹取（高清版 1360×640，231 张，上面是天、下面是整幅场景，青蛙小小的站在下面）。
+//   wutongshu123456/froggy-weather 取（小号用 sq 文件夹 498×498 方图，中号用 w3 文件夹 1360×640 横图，各 231 张，上面是天、下面是整幅场景，青蛙小小的站在下面）。
 // 第一次在 Scriptable 里运行时一次全下到手机里；之后小组件只用手机里的图，不再连 GitHub。
 // 按 天气 + 白天黑夜 + 冷不冷 挑图：10 度以下换“冷”的那组，0 度以下换“冰冻”的那组，暴雨暴雪用躲进蘑菇屋的那组。
 // 在 Scriptable 里运行会出菜单：预览 / 重新下载青蛙图 / 换彩云钥匙。
@@ -21,9 +21,13 @@ const LON = 120.16;         // 经度
 
 const KEY_NAME = "froggy_caiyun_token";
 
+// 桌面小组件里，Scriptable 会把边长超过 500 的图先压到 500 再用（App 里预览不压，所以预览清楚、桌面发糊）。
+// 所以小号、大号用提前裁好的方图 sq/（498×498，不会被压）；中号、超大号用整幅横图 w3/（1360×640，按需下载）。
+const WIDE = config.widgetFamily === "medium" || config.widgetFamily === "extraLarge";
+const SET = WIDE ? "w3" : "sq";
 const IMG_BASES = [
-  "https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/w3/",
-  "https://cdn.jsdelivr.net/gh/wutongshu123456/froggy-weather@main/w3/",
+  "https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/" + SET + "/",
+  "https://cdn.jsdelivr.net/gh/wutongshu123456/froggy-weather@main/" + SET + "/",
 ];
 
 // 每一组（天气_时段_温度档）里每张图的青蛙在左起第几格（图宽 1020）；有几个数就是有几张图
@@ -210,8 +214,10 @@ function isNum(x) { return typeof x === "number" && isFinite(x); }
 function pad2(n) { return (n < 10 ? "0" : "") + n; }
 
 const fm = FileManager.local();
-const dir = fm.joinPath(fm.documentsDirectory(), "froggy2026c");
+const dir = fm.joinPath(fm.documentsDirectory(), WIDE ? "froggy2026c" : "froggy2026s");
 for (const o of ["froggy2026", "froggy2026b"]) { try { const old = fm.joinPath(fm.documentsDirectory(), o); if (fm.fileExists(old)) fm.remove(old); } catch (e) {} }   // 上一版裁得太近的图，删掉省地方
+// 在 App 里运行时把上一版整包的大图（约 24M）清掉省地方；中号小组件要用时会自己按需再下
+if (!config.runsInWidget) { try { const big = fm.joinPath(fm.documentsDirectory(), "froggy2026c"); if (fm.fileExists(big)) fm.remove(big); } catch (e) {} }
 if (!fm.fileExists(dir)) fm.createDirectory(dir, true);
 
 // 取钥匙：钥匙串里有就用；没有且是在 App 里运行，就弹框让你粘贴
@@ -368,6 +374,7 @@ function frogX(name) {
 function cropFor(img, family, name) {
   const w = img.size.width, h = img.size.height;
   if (family === "medium" || family === "extraLarge") return img;
+  if (Math.abs(w - h) < 2) return img;   // 已经是裁好的方图，原样用，不再重画
   let cw = h;
   if (cw > w) cw = w;
   let x = Math.round(frogX(name) * w / 1020 - cw * 0.6);
