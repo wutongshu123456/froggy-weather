@@ -7,7 +7,7 @@
 // 钥匙不写在这个文件里：第一次在 Scriptable 里点运行时会弹框让你粘贴，
 // 之后存在手机的钥匙串里，别人拿到这个文件也看不到。
 // 青蛙图：2026 新版小青蛙（厚涂那套，图是谷歌的），从你自己的 GitHub 仓库
-//   wutongshu123456/froggy-weather 的 w2 文件夹取（231 张，上面是天、下面是整幅场景，青蛙小小的站在下面）。
+//   wutongshu123456/froggy-weather 的 w3 文件夹取（高清版 1360×640，231 张，上面是天、下面是整幅场景，青蛙小小的站在下面）。
 // 第一次在 Scriptable 里运行时一次全下到手机里；之后小组件只用手机里的图，不再连 GitHub。
 // 按 天气 + 白天黑夜 + 冷不冷 挑图：10 度以下换“冷”的那组，0 度以下换“冰冻”的那组，暴雨暴雪用躲进蘑菇屋的那组。
 // 在 Scriptable 里运行会出菜单：预览 / 重新下载青蛙图 / 换彩云钥匙。
@@ -22,8 +22,8 @@ const LON = 120.16;         // 经度
 const KEY_NAME = "froggy_caiyun_token";
 
 const IMG_BASES = [
-  "https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/w2/",
-  "https://cdn.jsdelivr.net/gh/wutongshu123456/froggy-weather@main/w2/",
+  "https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/w3/",
+  "https://cdn.jsdelivr.net/gh/wutongshu123456/froggy-weather@main/w3/",
 ];
 
 // 每一组（天气_时段_温度档）里每张图的青蛙在左起第几格（图宽 1020）；有几个数就是有几张图
@@ -210,8 +210,8 @@ function isNum(x) { return typeof x === "number" && isFinite(x); }
 function pad2(n) { return (n < 10 ? "0" : "") + n; }
 
 const fm = FileManager.local();
-const dir = fm.joinPath(fm.documentsDirectory(), "froggy2026b");
-try { const old = fm.joinPath(fm.documentsDirectory(), "froggy2026"); if (fm.fileExists(old)) fm.remove(old); } catch (e) {}   // 上一版裁得太近的图，删掉省地方
+const dir = fm.joinPath(fm.documentsDirectory(), "froggy2026c");
+for (const o of ["froggy2026", "froggy2026b"]) { try { const old = fm.joinPath(fm.documentsDirectory(), o); if (fm.fileExists(old)) fm.remove(old); } catch (e) {} }   // 上一版裁得太近的图，删掉省地方
 if (!fm.fileExists(dir)) fm.createDirectory(dir, true);
 
 // 取钥匙：钥匙串里有就用；没有且是在 App 里运行，就弹框让你粘贴
@@ -358,7 +358,7 @@ async function getImage(kind) {
   return null;
 }
 
-// 图是 1020×480：上半截是天，下半截是整幅场景，青蛙小小的站在下面，字放在左上的天上。
+// 图是 1360×640（2026-12-01 起高清版，位置表仍按 1020 宽记，下面按比例换算）：上半截是天，下半截是整幅场景，青蛙小小的站在下面，字放在左上的天上。
 // 中号、超大号：整张用。小号、大号：裁一块方的，尽量让青蛙落在右边六成的位置。
 function frogX(name) {
   const m = /^(.*)_(\d+)\.jpg$/.exec(name || "");
