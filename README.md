@@ -89,3 +89,8 @@ https://raw.githubusercontent.com/wutongshu123456/froggy-weather/main/standard/s
 ## 说明
 
 图片版权归 Google 所有。这里只是个人自用的备份，不作任何商业用途。
+
+
+## Scripting 版小组件
+
+`scripting/froggy.scripting` 是给 iPhone 上 Scripting 这个 App 用的整包（脚本 + 231 张 498×498 方图，约 10M），图随脚本装进手机，不用再下载。源码在 `scripting/源码/`。天气用彩云，钥匙第一次运行时填，只存在手机上。

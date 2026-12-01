@@ -1,0 +1,14 @@
+{
+  "name": "青蛙天气",
+  "version": "1.0.0",
+  "icon": "cloud.sun.fill",
+  "color": "rgba(52, 168, 83,1)",
+  "author": { "name": "Muse", "email": "", "homepage": "https://github.com/wutongshu123456/froggy-weather" },
+  "description": "谷歌小青蛙天气小组件，彩云天气数据，231 张图随脚本装在手机里。",
+  "localizedNames": { "zh": "青蛙天气", "en": "Froggy Weather" },
+  "localizedDescriptions": null,
+  "intentInputTypes": [],
+  "runInApp": false,
+  "remoteResource": null,
+  "contributors": []
+}
